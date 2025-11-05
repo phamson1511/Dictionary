@@ -1,0 +1,29 @@
+.button1:hover {
+     -fx-background-color: #87CEFA;
+}
+
+.button1 {
+     -fx-background-color: #FFDEAD;
+}
+
+.button2 {
+     -fx-background-color: #CD853F;
+}
+
+.button2:hover {
+     -fx-background-color: #87CEFA;
+}
+
+.answer {
+     -fx-background-color: #D2B48C;
+}
+
+.answer: hover {
+     -fx-background-color: #87CEFA;
+}
+.question {
+     -fx-background-color: #DAA520  ;
+}
+
+
+

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="HangmanView" prefHeight="500.0" prefWidth="1100.0" style="-fx-background-radius: 30; -fx-background-color: #fde8c5;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Dictionary.HangmanPlay">
+   <children>
+      <Label fx:id="label" alignment="CENTER" contentDisplay="CENTER" layoutX="543.0" layoutY="29.0" prefHeight="446.0" prefWidth="474.0" style="-fx-background-color: white; -fx-background-radius: 30;">
+         <font>
+            <Font name="System Bold" size="50.0" />
+         </font>
+      </Label>
+      <Button contentDisplay="GRAPHIC_ONLY" layoutX="8.0" layoutY="14.0" mnemonicParsing="false" onAction="#Quit" prefHeight="56.0" prefWidth="62.0" style="-fx-background-color: null;" text="Button">
+         <graphic>
+            <ImageView fitHeight="52.0" fitWidth="55.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@img/Back.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label alignment="CENTER" layoutX="13.0" layoutY="84.0" prefHeight="52.0" prefWidth="122.0" style="-fx-background-color: #a68b7b; -fx-background-radius: 30;" text="Hidden Word">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="hidLabel" alignment="CENTER" layoutX="147.0" layoutY="84.0" prefHeight="52.0" prefWidth="355.0" style="-fx-background-color: white; -fx-background-radius: 30;">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="12.0" layoutY="149.0" prefHeight="52.0" prefWidth="122.0" style="-fx-background-color: #a68b7b; -fx-background-radius: 30;" text="Attempts left">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="attempLabel" alignment="CENTER" layoutX="154.0" layoutY="149.0" prefHeight="52.0" prefWidth="80.0" style="-fx-background-color: white; -fx-background-radius: 30;">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="12.0" layoutY="208.0" prefHeight="52.0" prefWidth="122.0" style="-fx-background-color: #a68b7b; -fx-background-radius: 30;" text="Hints">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="hintLabel" alignment="CENTER" layoutX="154.0" layoutY="208.0" prefHeight="52.0" prefWidth="80.0" style="-fx-background-color: white; -fx-background-radius: 30;">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+      <TextField fx:id="fillLabel" layoutX="153.0" layoutY="284.0" onAction="#submit" prefHeight="52.0" prefWidth="355.0" promptText="Enter a letter or 'hint'">
+         <font>
+            <Font size="20.0" />
+         </font></TextField>
+      <Button contentDisplay="TOP" layoutX="61.0" layoutY="274.0" mnemonicParsing="false" onAction="#submit" prefHeight="60.0" prefWidth="68.0" style="-fx-background-radius: 30;" styleClass="button2" text="Submit">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="37.0" fitWidth="43.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@img/up.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label fx:id="showWord" alignment="CENTER" layoutX="153.0" layoutY="352.0" prefHeight="123.0" prefWidth="355.0" style="-fx-background-color: white; -fx-background-radius: 30;">
+         <font>
+            <Font name="Rockwell" size="15.0" />
+         </font></Label>
+      <Button contentDisplay="TOP" layoutX="61.0" layoutY="380.0" mnemonicParsing="false" onAction="#restart" prefHeight="60.0" prefWidth="68.0" style="-fx-background-radius: 30;" styleClass="button2" text="Restart">
+         <graphic>
+            <ImageView fitHeight="35.0" fitWidth="37.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@img/restart.png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="305.0" layoutY="32.0" mnemonicParsing="false" onAction="#setEasyMode" prefHeight="26.0" prefWidth="54.0" styleClass="button2" text="Easy" />
+      <Button layoutX="377.0" layoutY="32.0" mnemonicParsing="false" onAction="#setHardMode" prefHeight="26.0" prefWidth="54.0" styleClass="button2" text="Hard" />
+      <Label alignment="CENTER" layoutX="208.0" layoutY="22.0" prefHeight="44.0" prefWidth="80.0" style="-fx-background-color: #a68b7b; -fx-background-radius: 20;" text="Mode">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
